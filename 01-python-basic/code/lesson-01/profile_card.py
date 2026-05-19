@@ -1,0 +1,11 @@
+name = input("ชื่อ: ")
+school = input("โรงเรียน: ")
+classroom = input("ชั้น: ")
+hobby = input("งานอดิเรก: ")
+
+print("----- PROFILE CARD -----")
+print("ชื่อ:", name)
+print("โรงเรียน:", school)
+print("ชั้น:", classroom)
+print("งานอดิเรก:", hobby)
+print("------------------------")
