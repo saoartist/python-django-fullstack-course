@@ -1,140 +1,51 @@
-# Python → Django → DRF → Nuxt Fullstack Course 🚀
+# Python Django DRF Nuxt Bootcamp
 
-**สำหรับผู้เริ่มต้นอายุ 14 ปีที่เคยใช้ Wibecode**
+หลักสูตรนี้ออกแบบใหม่ให้เป็นเส้นทางเรียนจริงสาหรับผู้เรียนอายุ 14 ปีที่เริ่มจาก Wibecode และยังไม่เคยเขียนโค้ดแบบตัวหนังสือมาก่อน
 
-คอร์สนี้ออกแบบให้เรียนแบบจับมือทำ (Hands-on) ทีละขั้นตอน ไม่มีการข้ามขั้น และอธิบายทีละบรรทัด เพื่อให้ผู้เรียนหลุดออกจากการลากบล็อกมาเขียนโค้ดจริง
+แนวทางการสอนหลักของคอร์ส
+- 70% สร้างโปรเจกต์จริง
+- 20% อธิบายแนวคิดที่ต้องใช้
+- 10% ทฤษฎีพื้นฐานที่จาเป็น
 
----
+เป้าหมายปลายทาง
+- เขียน Python พื้นฐานได้อย่างมั่นใจ
+- คิดแก้ปัญหาเป็นขั้นตอน
+- สร้าง Backend ด้วย Django และ Django REST Framework
+- สร้าง Frontend ด้วย Nuxt
+- เชื่อมระบบเป็น Full Stack ได้ด้วยตัวเอง
 
-## 🎯 เป้าหมายปลายทาง
+โครงสร้างการเรียน
+- [01-python-basic](01-python-basic)
+- [02-problem-solving](02-problem-solving)
+- [03-web-concept](03-web-concept)
+- [04-django-basic](04-django-basic)
+- [05-django-rest-framework](05-django-rest-framework)
+- [06-nuxt-frontend](06-nuxt-frontend)
+- [07-fullstack-project](07-fullstack-project)
 
-✅ เขียน Python พื้นฐานได้
-✅ เข้าใจการคิดแก้ปัญหาแบบโปรแกรมเมอร์  
-✅ สร้าง Backend ด้วย Django REST Framework ได้  
-✅ สร้าง Frontend ด้วย Nuxt ได้  
-✅ เชื่อม Frontend + Backend ผ่าน API ได้จริง  
+เอกสารกลางของคอร์ส
+- [ROADMAP.md](ROADMAP.md)
+- [WEEKLY_PLAN.md](WEEKLY_PLAN.md)
+- [FINAL_PROJECTS.md](FINAL_PROJECTS.md)
+- [DEBUGGING_GUIDE.md](DEBUGGING_GUIDE.md)
 
----
+วิธีเรียนที่แนะนา
+1. เรียนตามลำดับ phase ห้ามข้าม
+2. เปิด tutorial.md แล้วพิมพ์ตามทีละขั้น
+3. ลองแก้โจทย์ใน exercises.md โดยไม่ดู completed-code ทันที
+4. ติดปัญหาให้ย้อนดู DEBUGGING_GUIDE.md แล้วลองแก้ด้วยตัวเองก่อน
+5. จบบทแล้วต่อ mini project ของ phase นั้นทันที
 
-## 📚 เส้นทางการเรียน
-
-### Phase 01: Python Basic 🐍
-📂 [**01-python-basic/**](01-python-basic/)
-- 📄 Lesson 01: ตัวแปรและการรับ/แสดงผล
-- 📄 Lesson 02: เงื่อนไข (If/Else)
-
-### Phase 02: Problem Solving 🧩
-📂 [**02-problem-solving/**](02-problem-solving/)
-- 📄 Lesson 01: คิดเป็นขั้นตอน (Algorithm)
-
-### Phase 03: Web Concept 🌐
-📂 [**03-web-concept/**](03-web-concept/)
-- 📄 Lesson 01: เว็บคืออะไร
-
-### Phase 04: Django Basic 🎯
-📂 [**04-django-basic/**](04-django-basic/)
-- 📄 Lesson 01: รู้จัก Django
-
-### Phase 05: Django REST Framework 🔌
-📂 [**05-django-rest-framework/**](05-django-rest-framework/)
-- 📄 Lesson 01: API คืออะไร
-
-### Phase 06: Nuxt Frontend 💻
-📂 [**06-nuxt-frontend/**](06-nuxt-frontend/)
-- 📄 Lesson 01: Nuxt คืออะไร
-
-### Phase 07: Fullstack Project 🚀
-📂 [**07-fullstack-project/**](07-fullstack-project/)
-- 📄 Mini Project 01: TODO App
-
----
-
-## 💡 วิธีเรียนแนะนำ
-
-1. **เรียนตามลำดับ** จาก Phase 01 → 07
-2. **อ่านไฟล์ lesson-XX.md** ในแต่ละ lesson
-3. **ทำ Exercises** ก่อนอ่านเฉลย
-4. **ตรวจสอบตัวเอง** ด้วย Checkpoints
-5. **ดูตัวอย่างโค้ด** เมื่อทำไม่ได้ (starter-code & completed-code)
-
----
-
-## 🛠 สิ่งที่ต้องติดตั้ง
-
-### ขั้นต่ำ
-- **Python 3.11+**
-- **VS Code** หรือ Text Editor ที่ชอบ
-
-### ตามขั้นตอนการเรียน
-- Django (Phase 04)
-- Django REST Framework (Phase 05)
-- Nuxt (Phase 06)
-
----
-
-## 📂 โครงสร้างแต่ละ Lesson
-
+รูปแบบโฟลเดอร์มาตรฐาน
 ```
-lesson-XX-ชื่อบท/
-├── lesson-XX.md          ← อ่านไฟล์นี้ (รวม tutorial + exercises + checkpoints)
-├── starter-code/         ← โค้ดเริ่มต้นที่ต้องเติม
-└── completed-code/       ← ตัวอย่างโค้ดสมบูรณ์
+lesson-xx-topic/
+	tutorial.md
+	exercises.md
+	starter-code/
+	completed-code/
+	assets/
 ```
 
----
-
-## 📝 โครงสร้างไฟล์ lesson-XX.md
-
-```markdown
-# Lesson 0X: ชื่อบท
-
-## วันนี้จะเรียนอะไร
-...
-
-## ทำไปเพื่ออะไร
-...
-
-## 📚 บทเรียน (Tutorial)
-...
-
-## 📝 Exercises (แบบฝึกหัด)
-...
-
-## ✓ Checkpoints (จุดเช็กความเข้าใจ)
-...
-
-## 💡 ถ้าทำไม่ได้
-ดูไฟล์ starter-code/ หรือ completed-code/
-```
-
----
-
-## 🎓 ทำให้สำเร็จได้อย่างไร
-
-- ✏️ **พิมพ์โค้ดเอง** อย่าคัดลอก (Copy-Paste)
-- 💭 **คิดก่อนแต่ละขั้น** ว่าจะเขียนอะไร
-- 🔍 **อ่าน Error Message** อย่างละเอียด
-- 📞 **ถามสำหรับสิ่งที่งง** ไม่อาย
-- ⏸ **หยุดถ้ารู้สึกว่ากำลังจะสับสน** กลับไปอ่าน tutorial ใหม่
-
----
-
-## 🤝 ติดต่อและสนับสนุน
-
-หากมีคำถามหรือมีข้อเสนอแนะ โปรดสร้าง Issue หรือ Pull Request
-
----
-
-**Happy Coding! 🎉**
-- VS Code
-- Node.js LTS (ใช้ตอนเรียน Nuxt)
-- Postman (ใช้ทดสอบ API)
-
-## กติกาการเรียนในคอร์สนี้
-
-- อธิบายแบบจับมือทำ ทีละขั้น
-- อธิบายโค้ดทุกบรรทัดสำคัญ
-- ใช้ภาษาง่าย ลดศัพท์ยาก
-- มีตัวอย่างใกล้ตัว เช่น ร้านค้า นักเรียน คะแนน สมุดจด
-
-เริ่มเลยที่ไฟล์ `00-roadmap/README.md` แล้วค่อยไป `01-python-basic/lesson-01.md`
+หมายเหตุ
+- ไม่ใช้ไฟล์ checkpoints.md แยก แต่แทรก Checkpoint ไว้ใน tutorial.md อย่างเป็นธรรมชาติ
+- ทุกบทเรียนใช้ภาษาไทยง่าย เน้นอธิบายคาศัพท์เทคนิคด้วยตัวอย่างใกล้ตัว

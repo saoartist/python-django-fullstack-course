@@ -1,0 +1,5 @@
+- [x] GET /todos -> 200
+- [x] POST /todos -> 201
+- [x] PUT /todos/:id -> 200
+- [x] DELETE /todos/:id -> 204
+- [x] Error case: POST body ไม่ครบ -> 400

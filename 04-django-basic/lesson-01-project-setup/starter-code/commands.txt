@@ -1,0 +1,3 @@
+python -m venv .venv
+pip install django
+# TODO: เขียนคาสั่ง startproject และ runserver ต่อ

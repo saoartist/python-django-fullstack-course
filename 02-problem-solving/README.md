@@ -1,20 +1,26 @@
-# Phase 02: Problem Solving 🧩
+# Phase 02: Problem Solving
 
-**เป้าหมายการเรียนรู้:**
-- ฝึกคิดเป็นขั้นตอน (Algorithm)
-- แก้ปัญหาด้วยโค้ด Python
-- ฝึก debug และอ่าน error
+## 1) เป้าหมายของ phase นี้
+- ฝึกคิดแบบนักพัฒนา ไม่เดาโค้ดแบบสุ่ม
 
-**พื้นฐานที่ควรมี:**
-- เข้าใจ Python เบื้องต้น (ตัวแปร, if/else, input/output)
+## 2) เมื่อเรียนจบจะทาอะไรได้
+- แตกโจทย์เป็นขั้นตอนและเขียน pseudo-step ได้
+- Debug โปรแกรม Python พื้นฐานได้เอง
 
-**เมื่อเรียนจบ:**
-- เขียนโปรแกรมแก้ปัญหาง่าย ๆ ได้
-- อ่านและเข้าใจ error message
-- พร้อมต่อยอดสู่การสร้างระบบจริง
+## 3) Prerequisite
+- ผ่าน Phase 01
 
----
+## 4) Project ที่จะได้ทา
+- Mini Project: Student Score System
 
-## 📚 บทเรียน
+## 5) Roadmap ของ phase
+1. lesson-01-algorithm-thinking
+2. lesson-02-debugging
+3. mini-project-student-score-system
 
-- 📂 `lesson-01-algorithm-thinking/` → เปิดไฟล์ **lesson-01.md**
+## 6) Learning Philosophy
+- เน้นคิดก่อนเขียนจริง
+- ผิดได้และแก้ได้ คือทักษะสาคัญของโปรแกรมเมอร์
+
+## 7) Estimated Study Time
+- 1 ถึง 2 สัปดาห์

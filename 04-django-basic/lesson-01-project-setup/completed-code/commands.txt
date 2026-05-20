@@ -1,0 +1,4 @@
+python -m venv .venv
+pip install django
+django-admin startproject school_site .
+python manage.py runserver

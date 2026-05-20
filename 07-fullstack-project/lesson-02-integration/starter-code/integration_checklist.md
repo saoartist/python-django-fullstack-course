@@ -1,0 +1,5 @@
+- [ ] ตั้งค่า API URL
+- [ ] GET รายการ TODO
+- [ ] POST เพิ่ม TODO
+- [ ] DELETE ลบ TODO
+- [ ] จัดการ error และ loading

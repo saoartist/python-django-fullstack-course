@@ -1,0 +1,5 @@
+- [x] ตั้งค่า API URL ถูกต้อง
+- [x] GET /api/todos ทดสอบผ่าน
+- [x] POST /api/todos ทดสอบผ่าน
+- [x] DELETE /api/todos/:id ทดสอบผ่าน
+- [x] แสดง loading และ error บนหน้าเว็บ

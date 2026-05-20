@@ -1,18 +1,27 @@
-# Phase 03: Web Concept 🌐
+# Phase 03: Web Concept
 
-**เป้าหมายการเรียนรู้:**
-- เข้าใจภาพรวมของเว็บ (Frontend, Backend, Database, API)
-- รู้จักการสื่อสารระหว่างส่วนต่าง ๆ ของเว็บ
+## 1) เป้าหมายของ phase นี้
+- ปูภาพใหญ่ของระบบเว็บก่อนเริ่ม framework จริง
 
-**พื้นฐานที่ควรมี:**
-- เข้าใจ Python เบื้องต้น
+## 2) เมื่อเรียนจบจะทาอะไรได้
+- อธิบายเส้นทางข้อมูลจากผู้ใช้ไปฐานข้อมูลและกลับมาได้
+- แยกบทบาท Frontend Backend Database API ได้
 
-**เมื่อเรียนจบ:**
-- อธิบายได้ว่าเว็บทำงานยังไง
-- แยกแยะหน้าที่ของแต่ละส่วนได้
+## 3) Prerequisite
+- ผ่าน Phase 01 และ 02
 
----
+## 4) Project ที่จะได้ทา
+- Mini Project: Request Flow Simulator
 
-## 📚 บทเรียน
+## 5) Roadmap ของ phase
+1. lesson-01-frontend-backend
+2. lesson-02-database-api
+3. lesson-03-http-basic
+4. mini-project-request-flow-simulator
 
-- 📂 `lesson-01-what-is-web/` → เปิดไฟล์ **lesson-01.md**
+## 6) Learning Philosophy
+- ใช้ภาพเปรียบเทียบร้านค้าและโรงเรียนเพื่อลดศัพท์ยาก
+- ไม่รีบลง framework จนกว่าจะเข้าใจภาพรวม
+
+## 7) Estimated Study Time
+- 1 สัปดาห์

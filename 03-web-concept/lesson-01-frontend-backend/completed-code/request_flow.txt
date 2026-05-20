@@ -1,0 +1,1 @@
+ผู้ใช้ -> Frontend -> Backend API -> Database -> Backend API -> Frontend -> ผู้ใช้

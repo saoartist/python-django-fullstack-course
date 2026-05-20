@@ -1,18 +1,26 @@
-# Phase 07: Fullstack Project 🚀
+# Phase 07: Fullstack Project
 
-**เป้าหมายการเรียนรู้:**
-- สร้างโปรเจกต์จริงที่เชื่อมต่อ Frontend, Backend, Database
-- ฝึกแก้ปัญหาและทำงานแบบโปรเจกต์จริง
+## 1) เป้าหมายของ phase นี้
+- รวมความรู้ทุก phase เป็นระบบที่ใช้งานได้จริง
 
-**พื้นฐานที่ควรมี:**
-- เข้าใจ Python, Django, API, Nuxt เบื้องต้น
+## 2) เมื่อเรียนจบจะทาอะไรได้
+- วางสถาปัตยกรรมและลงมือสร้าง Full Stack App เอง
+- แก้ปัญหา integration ระหว่าง frontend และ backend ได้
 
-**เมื่อเรียนจบ:**
-- สร้างแอป TODO หรือ Notes ที่ใช้งานได้จริง
-- เชื่อมต่อ Frontend กับ Backend ได้
+## 3) Prerequisite
+- ผ่าน Phase 01 ถึง 06
 
----
+## 4) Project ที่จะได้ทา
+- Mini Project: Fullstack Todo
 
-## 📚 Mini Projects
+## 5) Roadmap ของ phase
+1. lesson-01-architecture
+2. lesson-02-integration
+3. mini-project-fullstack-todo
 
-- 📂 `mini-project-01-todo-app/` → เปิดไฟล์ **mini-project-01.md**
+## 6) Learning Philosophy
+- สะท้อนวิธีทางานจริงของทีมพัฒนา
+- ส่งงานเป็น milestone และแก้บั๊กตามลาดับความสาคัญ
+
+## 7) Estimated Study Time
+- 2 ถึง 4 สัปดาห์

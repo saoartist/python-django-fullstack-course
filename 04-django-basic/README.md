@@ -1,20 +1,28 @@
-# Phase 04: Django Basic 🎯
+# Phase 04: Django Basic
 
-**เป้าหมายการเรียนรู้:**
-- เข้าใจโครงสร้างโปรเจกต์ Django
-- สร้างเว็บแอปง่าย ๆ ได้
-- ใช้งาน Django Admin
+## 1) เป้าหมายของ phase นี้
+- สร้าง backend ด้วย Django แบบมีโครงสร้างชัดเจน
 
-**พื้นฐานที่ควรมี:**
-- เข้าใจ Python และแนวคิดเว็บเบื้องต้น
+## 2) เมื่อเรียนจบจะทาอะไรได้
+- สร้างโปรเจกต์ Django และแอปย่อยได้
+- เขียน URL View Model และใช้ Admin จัดการข้อมูลได้
 
-**เมื่อเรียนจบ:**
-- สร้างโปรเจกต์ Django ได้
-- ใช้งาน Django Admin ได้
-- เข้าใจการเชื่อมต่อกับ Database
+## 3) Prerequisite
+- ผ่าน Phase 01 ถึง 03
 
----
+## 4) Project ที่จะได้ทา
+- Mini Project: School Blog
 
-## 📚 บทเรียน
+## 5) Roadmap ของ phase
+1. lesson-01-project-setup
+2. lesson-02-url-view
+3. lesson-03-model-database
+4. lesson-04-admin-panel
+5. mini-project-school-blog
 
-- 📂 `lesson-01-django-intro/` → เปิดไฟล์ **lesson-01.md**
+## 6) Learning Philosophy
+- ทุกบทเริ่มจากโค้ดที่รันได้จริง
+- สอนทีละไฟล์ก่อนค่อยเชื่อมภาพรวม
+
+## 7) Estimated Study Time
+- 2 ถึง 3 สัปดาห์
